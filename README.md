@@ -35,8 +35,8 @@
   <summary>:zap: My Gear</summary>
   <br>
   <img align="left" alt="Tejas' Gear" src="https://img.shields.io/badge/macOS-MacBook_Air_M4-FFFFFF?style=for-the-badge&logo=macOS&logoColor=white" />
-  <img align="left" alt="Tejas' Gear" src="https://img.shields.io/badge/Windows-HP_Pavillion_15s-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-
+  <img align="left" alt="Tejas' Gear" src="https://img.shields.io/badge/Windows-HP_Pavillion_15s-0078D6?style=for-the-badge&logo=hp&logoColor=white" />
+  <img align="left" alt="Tejas' Gear" src="https://img.shields.io/badge/Sony-WH1000XM5-0078D6?style=for-the-badge&logo=apple%20music&logoColor=white" />
 </details>
 
 
