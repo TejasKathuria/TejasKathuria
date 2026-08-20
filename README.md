@@ -20,15 +20,6 @@
    ### Connect with me!
    <div align='center'>
      <img src="https://img.shields.io/twitter/follow/Tejaskathuria_?style=social">
-     
-  ---
-<details>
-  <summary>:zap: GitHub Stats</summary>
-  <br>
-  <img align="centre" alt="Tejas' GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=TejasKathuria&theme=blue-green" />
-  <img align="centre" alt="Tejas' Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TejasKathuria&layout=compact&bg_color=000000&text_color=FFFFFF" />
-
-</details>
 
  ---
 <details>
